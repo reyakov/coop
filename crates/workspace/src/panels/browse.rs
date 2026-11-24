@@ -8,9 +8,8 @@ use gpui::{
     StatefulInteractiveElement, Styled, Subscription, Task, WeakEntity, Window, div, px, relative,
     size, transparent_black,
 };
-use gpui_base::{VirtualListScrollHandle, v_virtual_list};
 use gpui_kit::assets::IconName;
-use gpui_kit::base::StyledExt as _;
+use gpui_kit::base::{StyledExt as _, VirtualListScrollHandle, v_virtual_list};
 use gpui_kit::component::button::{Button, ButtonVariants};
 use gpui_kit::component::dock::{DockArea, DockPlacement, Panel, PanelEvent, PanelHandle};
 use gpui_kit::component::input::{Input, InputEvent, InputState};

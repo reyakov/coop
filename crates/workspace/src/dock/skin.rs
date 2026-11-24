@@ -8,11 +8,11 @@ use gpui::{
     IntoElement, MouseMoveEvent, MouseUpEvent, ParentElement as _, Pixels, Render, Stateful, Style,
     Styled as _, WeakEntity, Window, div, px,
 };
-use gpui_base::dock::{
+use gpui_kit::base::dock::{
     DockArea, DockAreaRenderer, DockContext, DockEvent, DockPlacement, NodeId, PanelState,
     PanelView, TabGroupRenderer,
 };
-use gpui_base::{HandleEdge, resize_handle};
+use gpui_kit::base::{HandleEdge, resize_handle};
 use gpui_kit::component::ActiveTheme as _;
 use gpui_kit::component::dock::panel_handle;
 
@@ -169,14 +169,6 @@ impl CoopDockSkin {
 struct DockResizeTracker {
     dock: DockContext,
     shared: Rc<SkinShared>,
-}
-
-impl IntoElement for DockResizeTracker {
-    type Element = Self;
-
-    fn into_element(self) -> Self::Element {
-        self
-    }
 }
 
 impl Element for DockResizeTracker {

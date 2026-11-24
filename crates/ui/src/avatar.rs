@@ -5,8 +5,7 @@ use gpui::{
     App, Div, Hsla, InteractiveElement, IntoElement, ParentElement, Pixels, RenderOnce,
     SharedString, StyleRefinement, Styled, Window, div, px,
 };
-use gpui_base::AvatarImage;
-use gpui_kit::base::StyledExt as _;
+use gpui_kit::base::{AvatarImage, StyledExt as _};
 use gpui_kit::component::menu::DropdownMenu;
 use gpui_kit::component::{ActiveTheme, Selectable, Sizable, Size};
 

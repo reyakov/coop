@@ -10,11 +10,11 @@ use gpui::{
     ScrollHandle, SharedString, Stateful, StatefulInteractiveElement as _, StyleRefinement,
     Styled as _, Window, div, px, size,
 };
-use gpui_base::dock::{
+use gpui_kit::base::dock::{
     AnyDrag, DockPlacement, DragPanel, DropIndicator, NodeId, PaneNode, PaneRef,
     PanelView as BasePanelView, TabGroupContext, TabGroupRenderer,
 };
-use gpui_base::{ElementExt, InteractiveElementExt, Tab, Tabs};
+use gpui_kit::base::{ElementExt, InteractiveElementExt, Tab, Tabs};
 use gpui_kit::assets::IconName;
 use gpui_kit::component::animation::{Lerp as _, ease_out_cubic};
 use gpui_kit::component::button::{Button, ButtonVariants as _};

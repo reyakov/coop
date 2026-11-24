@@ -9,15 +9,13 @@ edition = "2024"
 publish = false
 
 [workspace.dependencies]
-gpui = { package = "gpui-pre", version = "0.3.12" }
-gpui_platform = { package = "gpui-pre-platform", version = "0.3.12", features = ["font-kit", "x11", "wayland"] }
-gpui_web = { package = "gpui-pre-web", version = "0.3.12" }
-gpui_util = { package = "gpui-pre-util", version = "0.3.12" }
-reqwest_client = { package = "gpui-pre-reqwest-client", version = "0.3.12" }
+gpui = { package = "gpui-pre", version = "0.3.14" }
+gpui_platform = { package = "gpui-pre-platform", version = "0.3.14", features = ["font-kit", "x11", "wayland"] }
+gpui_web = { package = "gpui-pre-web", version = "0.3.14" }
+gpui_util = { package = "gpui-pre-util", version = "0.3.14" }
+reqwest_client = { package = "gpui-pre-reqwest-client", version = "0.3.14" }
 gpui_tokio = { path = "crates/gpui_tokio" }
-
-gpui-base = "0.9.1"
-gpui-kit = "0.9.1"
+gpui-kit = "0.11.0"
 
 # Nostr
 nostr-lmdb = { git = "https://github.com/rust-nostr/nostr" }

@@ -2,7 +2,7 @@ use std::sync::Arc;
 
 use chat_ui::ChatPanel;
 use gpui::{App, Entity, Pixels, SharedString, WeakEntity, Window, px};
-use gpui_base::dock::PanelView;
+use gpui_kit::base::dock::PanelView;
 use gpui_kit::component::dock::{DockArea, DockPlacement, PanelHandle, PanelId};
 use nip29::GroupKey;
 use nip29_ui::GroupPanel;

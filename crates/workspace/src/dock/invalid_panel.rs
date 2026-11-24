@@ -2,7 +2,7 @@ use gpui::{
     App, Context, EventEmitter, FocusHandle, Focusable, IntoElement, ParentElement as _, Render,
     SharedString, Styled as _, Window, div,
 };
-use gpui_base::dock::PanelState;
+use gpui_kit::base::dock::PanelState;
 use gpui_kit::component::ActiveTheme as _;
 use gpui_kit::component::dock::{BasePanel, Panel, PanelEvent};
 

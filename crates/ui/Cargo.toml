@@ -9,7 +9,6 @@ publish.workspace = true
 common = { path = "../common" }
 person = { path = "../person" }
 gpui.workspace = true
-gpui-base.workspace = true
 gpui-kit.workspace = true
 nostr-sdk.workspace = true
 smallvec.workspace = true

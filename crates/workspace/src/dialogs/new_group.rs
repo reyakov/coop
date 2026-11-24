@@ -5,7 +5,7 @@ use gpui::{
     ParentElement, Render, SharedString, StatefulInteractiveElement as _, StyleRefinement, Styled,
     Subscription, Task, WeakEntity, Window, div, px, rems,
 };
-use gpui_base::{Popup, Select};
+use gpui_kit::base::{Popup, Select};
 use gpui_kit::assets::IconName;
 use gpui_kit::base::StyledExt as _;
 use gpui_kit::component::button::{Button, ButtonVariants};

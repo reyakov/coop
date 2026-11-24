@@ -6,7 +6,6 @@ publish.workspace = true
 
 [dependencies]
 ui = { path = "../ui" }
-gpui-kit.workspace = true
 common = { path = "../common" }
 state = { path = "../state" }
 nip29 = { path = "../nip29" }
@@ -20,7 +19,7 @@ person = { path = "../person" }
 auto_update = { path = "../auto_update" }
 
 gpui.workspace = true
-gpui-base.workspace = true
+gpui-kit.workspace = true
 nostr-sdk.workspace = true
 instant.workspace = true
 nostr-connect.workspace = true
