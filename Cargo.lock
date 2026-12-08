@@ -480,7 +480,7 @@ dependencies = [
 
 [[package]]
 name = "assets"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "gpui-kit",
  "gpui-pre",
@@ -724,7 +724,7 @@ dependencies = [
 
 [[package]]
 name = "auto_update"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "futures",
  "gpui-pre",
@@ -1527,7 +1527,7 @@ dependencies = [
 
 [[package]]
 name = "chat"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "common",
@@ -1549,7 +1549,7 @@ dependencies = [
 
 [[package]]
 name = "chat_ui"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "chat",
@@ -1765,7 +1765,7 @@ dependencies = [
 
 [[package]]
 name = "common"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "chrono",
@@ -1890,7 +1890,7 @@ dependencies = [
 
 [[package]]
 name = "coop"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "assets",
  "auto_update",
@@ -1914,7 +1914,7 @@ dependencies = [
 
 [[package]]
 name = "coop_web"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "assets",
  "chat",
@@ -6349,7 +6349,7 @@ checksum = "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
 
 [[package]]
 name = "nip29"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "chat",
@@ -6366,7 +6366,7 @@ dependencies = [
 
 [[package]]
 name = "nip29_ui"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "chat",
@@ -6389,7 +6389,7 @@ dependencies = [
 
 [[package]]
 name = "nip4e"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "flume",
@@ -6407,7 +6407,7 @@ dependencies = [
 
 [[package]]
 name = "nip60"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "cdk",
@@ -6429,7 +6429,7 @@ dependencies = [
 
 [[package]]
 name = "nip60_ui"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "common",
@@ -7608,7 +7608,7 @@ checksum = "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220"
 
 [[package]]
 name = "person"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "common",
@@ -9205,7 +9205,7 @@ dependencies = [
 
 [[package]]
 name = "settings"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "common",
@@ -9442,7 +9442,7 @@ dependencies = [
 
 [[package]]
 name = "speech"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "common",
@@ -9553,7 +9553,7 @@ checksum = "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596"
 
 [[package]]
 name = "state"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "aes-gcm",
  "anyhow",
@@ -10517,7 +10517,7 @@ dependencies = [
 
 [[package]]
 name = "ui"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "common",
  "gpui-kit",
@@ -12013,7 +12013,7 @@ checksum = "1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e"
 
 [[package]]
 name = "workspace"
-version = "2026.11.1"
+version = "2026.12.1"
 dependencies = [
  "anyhow",
  "auto_update",
