@@ -119,7 +119,7 @@ pub fn run() -> Result<(), JsValue> {
             gpui_kit::open_window(WindowOptions::default(), cx, |window, cx| {
                 workspace::init(window, cx)
             })
-            .expect("Failed to open window. Please restart the application.");
+            .detach_and_log_err(cx);
 
             cx.activate(true);
         }));

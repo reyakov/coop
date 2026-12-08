@@ -2,7 +2,7 @@ use std::sync::{Arc, Mutex};
 
 use chat_ui::ToggleDictation;
 use gpui::{
-    App, Bounds, KeyBinding, Menu, MenuItem, SharedString, TitlebarOptions,
+    App, Bounds, KeyBinding, Menu, MenuItem, SharedString, TaskExt, TitlebarOptions,
     WindowBackgroundAppearance, WindowBounds, WindowDecorations, WindowKind, WindowOptions,
     actions, point, px, size,
 };
@@ -119,8 +119,7 @@ fn main() {
                 ..Default::default()
             };
 
-            gpui_kit::open_window(opts, cx, workspace::init)
-                .expect("Failed to open window. Please restart the application.");
+            gpui_kit::open_window(opts, cx, workspace::init).detach_and_log_err(cx);
 
             cx.activate(true);
         });

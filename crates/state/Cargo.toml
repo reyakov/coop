@@ -22,7 +22,7 @@ webbrowser.workspace = true
 serde_json.workspace = true
 log.workspace = true
 
-mime_guess = "2.0.4"
+mime_guess = "2.0.5"
 
 aes-gcm.workspace = true
 sha2.workspace = true
@@ -45,7 +45,7 @@ web-sys = { version = "0.3", features = [
     "Url",
     "Window",
 ] }
-sqlite-wasm-rs = "0.5"
+sqlite-wasm-rs = "0.5.5"
 sqlite-wasm-vfs = "0.2"
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]

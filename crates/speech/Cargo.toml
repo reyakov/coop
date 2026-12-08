@@ -15,11 +15,11 @@ tts.workspace = true
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 common = { path = "../common" }
-parakeet-rs = "=0.3.8"
-ort = "=2.0.0-rc.13"
-reqwest = { version = "0.12", default-features = false, features = [
+parakeet-rs = "=0.4.4"
+ort = "=2.0.0-rc.15"
+reqwest = { version = "0.13", default-features = false, features = [
     "blocking",
-    "rustls-tls",
+    "rustls",
 ] }
 serde.workspace = true
 serde_json.workspace = true

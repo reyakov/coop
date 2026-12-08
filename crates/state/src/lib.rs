@@ -279,9 +279,13 @@ impl NostrRegistry {
                             let uri = NostrConnectUri::parse(base)?;
 
                             // Construct the nostr connect signer
-                            let signer = NostrConnect::builder(uri, keys)
-                                .auth_url_handler(Arc::new(CoopAuthUrlHandler))
-                                .build()?;
+                            let mut signer = NostrConnect::new(
+                                uri,
+                                keys,
+                                Duration::from_secs(NOSTR_CONNECT_TIMEOUT),
+                                None,
+                            )?;
+                            signer.auth_url_handler(CoopAuthUrlHandler);
 
                             this.update(cx, |this, cx| {
                                 this.set_signer(signer, cx);
@@ -468,9 +472,13 @@ impl NostrRegistry {
         let write = Task::ready(Ok::<(), Error>(()));
 
         cx.spawn(async move |this, cx| {
-            let signer = NostrConnect::builder(connect_uri, keys)
-                .auth_url_handler(Arc::new(CoopAuthUrlHandler))
-                .build()?;
+            let mut signer = NostrConnect::new(
+                connect_uri,
+                keys,
+                Duration::from_secs(NOSTR_CONNECT_TIMEOUT),
+                None,
+            )?;
+            signer.auth_url_handler(CoopAuthUrlHandler);
 
             // Verify the bunker responds before persisting the credential
             let public_key = signer.get_public_key_async().await?;

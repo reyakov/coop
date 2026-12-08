@@ -8,12 +8,12 @@ repository = "https://github.com/nostrdevkit/nostr"
 publish = false
 
 [dependencies]
-atomic-destructor = "0.2"
+atomic-destructor = "0.3"
 event-listener = "5"
 nostr.workspace = true
-opaquerr = { version = "0.1", features = ["alloc"] }
+opaquerr = { version = "0.2", features = ["alloc"] }
 serde.workspace = true
 serde_json.workspace = true
 smol.workspace = true
 tracing = { version = "0.1", features = ["std"] }
-uuid = { version = "1.23", features = ["serde", "v4"] }
+uuid = { version = "1.29", features = ["serde", "v4"] }

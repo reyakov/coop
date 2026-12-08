@@ -1,7 +1,7 @@
 use std::path::PathBuf;
 
 use aes_gcm::aead::consts::{U12, U16, U32};
-use aes_gcm::aead::{Aead, AeadCore, KeyInit, OsRng};
+use aes_gcm::aead::{Aead, Generate, Key, KeyInit};
 use aes_gcm::aes::Aes256;
 use aes_gcm::{Aes256Gcm, AesGcm, Nonce};
 use anyhow::{Error, anyhow, bail};
@@ -168,8 +168,8 @@ impl LocalFile {
 }
 
 pub(crate) fn encrypt(data: &[u8]) -> Result<EncryptedFile, Error> {
-    let key = Aes256Gcm::generate_key(OsRng);
-    let nonce = AesGcm::<Aes256, U16>::generate_nonce(OsRng);
+    let key = Key::<Aes256Gcm>::generate();
+    let nonce = Nonce::<U16>::generate();
     let cipher = AesGcm::<Aes256, U16>::new(&key);
 
     let data = cipher
@@ -197,15 +197,15 @@ pub(crate) fn decrypt(data: &[u8], key: &str, nonce: &str) -> Result<Vec<u8>, Er
     match nonce.len() {
         12 => Aes256Gcm::new_from_slice(&key)
             .map_err(|_| anyhow!("Invalid decryption key"))?
-            .decrypt(Nonce::<U12>::from_slice(&nonce), data)
+            .decrypt(&Nonce::<U12>::try_from(nonce.as_slice())?, data)
             .map_err(|_| anyhow!("Failed to decrypt file")),
         16 => AesGcm::<Aes256, U16>::new_from_slice(&key)
             .map_err(|_| anyhow!("Invalid decryption key"))?
-            .decrypt(Nonce::<U16>::from_slice(&nonce), data)
+            .decrypt(&Nonce::<U16>::try_from(nonce.as_slice())?, data)
             .map_err(|_| anyhow!("Failed to decrypt file")),
         32 => AesGcm::<Aes256, U32>::new_from_slice(&key)
             .map_err(|_| anyhow!("Invalid decryption key"))?
-            .decrypt(Nonce::<U32>::from_slice(&nonce), data)
+            .decrypt(&Nonce::<U32>::try_from(nonce.as_slice())?, data)
             .map_err(|_| anyhow!("Failed to decrypt file")),
         len => bail!("Unsupported decryption nonce length: {len} bytes"),
     }

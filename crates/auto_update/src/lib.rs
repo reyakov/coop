@@ -182,6 +182,7 @@ impl AutoUpdater {
                 format!("Version {version} ready — restart to apply").into()
             }
             UpdateStatus::Errored(message) => format!("Update failed: {message}").into(),
+            _ => "Update in progress…".into(),
         }
     }
 

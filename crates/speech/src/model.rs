@@ -237,7 +237,13 @@ fn download_file(
         }
     }
 
-    if size != file.size || format!("{:x}", hash.finalize()) != file.sha256 {
+    let digest: String = hash
+        .finalize()
+        .iter()
+        .map(|byte| format!("{byte:02x}"))
+        .collect();
+
+    if size != file.size || digest != file.sha256 {
         bail!("Model checksum verification failed");
     }
 
