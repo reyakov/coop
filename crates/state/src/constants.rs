@@ -30,7 +30,11 @@ pub(crate) const INDEXER_RELAYS: [&str; 2] =
     ["wss://indexer.coracle.social", "wss://user.kindpag.es"];
 
 /// Default search relays
-pub(crate) const SEARCH_RELAYS: [&str; 2] = ["wss://antiprimal.net", "wss://search.nos.today"];
+pub(crate) const SEARCH_RELAYS: [&str; 3] = [
+    "wss://relay.ditto.pub",
+    "wss://search.nos.today",
+    "wss://relay.noswhere.com",
+];
 
 /// Default bootstrap relays
 pub const BOOTSTRAP_RELAYS: [&str; 3] = [
